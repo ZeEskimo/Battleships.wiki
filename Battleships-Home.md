@@ -24,6 +24,7 @@ played.
 
 ### Gameplay
 Before play begins, each player secretly arranges their ships on their primary grid. Each ship occupies a number of consecutive squares on the grid, arranged either horizontally or vertically. The number of squares for each ship is determined by the type of the ship. The ships cannot overlap (i.e., only one ship can occupy any given square in the grid). The types and numbers of ships allowed are the same for each player. These may vary depending on the rules..
+![battleship image](battleship2.png)
 
 ###Assets:
 List what assets are needed. This includes images and sounds. There is no need
