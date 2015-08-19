@@ -8,8 +8,7 @@ This wiki was used for Week 3 tasks for Development Projects P1.
 Jaxon, Will and Vik documenting the global-phenomenon Battleships!
 
 ### Overview of the gameplay.
-A very short description of the story (a few sentences), target platform, visual style
-and audio style.
+Battleship is a worldwide guessing game for 2 players.It was come from World War 1 which is a pencil and paper game at that time which in 1930s.
 
 ### Game screens and flow.
 Show the basic screens of the game and how a player can get between each. (See
