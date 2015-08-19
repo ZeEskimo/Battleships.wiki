@@ -3,6 +3,8 @@
 This wiki is a game design document regarding the game Battleships. Using a few resources from [Gamasutra](http://www.gamasutra.com/view/feature/131791/), we will create the framework for the game design document.
 This wiki was used for Week 3 tasks for Development Projects P1.
 
+This article has being modified at the start of class. Testing changes.
+
 ### Team details
 
 Jaxon, Will and Vik documenting the global-phenomenon Battleships!
