@@ -10,6 +10,8 @@ Jaxon, Will and Vik documenting the global-phenomenon Battleships!
 ### Overview of the gameplay.
 Battleship is a worldwide guessing game for 2 players.It was come from World War 1 which is a pencil and paper game at that time which in 1930s.
 
+![battleship image](/battleship1.png)
+
 ### Game screens and flow.
 Show the basic screens of the game and how a player can get between each. (See
 the Notes at the end of this document.) For example, show the intro/splash screen,
