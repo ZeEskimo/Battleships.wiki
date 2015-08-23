@@ -28,7 +28,17 @@ Before play begins, each player secretly arranges their ships on their primary g
 ![battleship image](battleship2.png)
 
 ###Assets:
-List what assets are needed. This includes images and sounds. There is no need
-for actual images, just a clear list of what is needed. 
+The required assets for Battleships.
+
+Images:
+- Square-Grid Background for ship locations
+- Hit Markers
+- Miss Markers
+- Full ship images when ship is fully destroyed
+
+Sounds:
+- Hit Register
+- Miss Marker
+- Explostion noice for fully sunk ship
 
 End wiki
