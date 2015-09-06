@@ -29,6 +29,7 @@ Before play begins, each player secretly arranges their ships on their primary g
 
 ###Assets:
 The required assets for Battleships.
+![Battleship USS Alabamba(ussalabamba.jpg)]
 
 Images:
 - Square-Grid Background for ship locations
